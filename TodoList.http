@@ -1,0 +1,18 @@
+@TodoList_HostAddress = https://localhost:7101
+
+
+
+POST {{TodoList_HostAddress}}/api/user/createUser
+Content-Type: application/json
+
+{
+  "FirstName": "Denis",
+  "LastName": "Wachira",
+  "Email": "Wachira1@gmail.com"
+}
+
+###
+
+GET {{TodoList_HostAddress}}/api/user/getUsers
+
+###
